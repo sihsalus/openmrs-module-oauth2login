@@ -33,9 +33,10 @@
 		<javax.servletVersion>2.0</javax.servletVersion>
 		<javax.servlet-apiVersion>3.0.1</javax.servlet-apiVersion>
 		<spring-security-oauth2Version>2.3.5.RELEASE</spring-security-oauth2Version>
-		<json-pathVersion>2.4.0</json-pathVersion>
+		<json-pathVersion>2.10.0</json-pathVersion>
+		<json-smartVersion>2.6.0</json-smartVersion>
 		<jjwtVersion>0.11.2</jjwtVersion>
-		<jose4jVersion>0.7.8</jose4jVersion>
+		<jose4jVersion>0.9.7</jose4jVersion>
 	</properties>
 
 	<modules>
@@ -81,6 +82,12 @@
 					<source>1.8</source>
 					<target>1.8</target>
 				</configuration>
+			</plugin>
+			<!-- Pinned: newer versions no longer run the JUnit 4.11 these tests use. -->
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-surefire-plugin</artifactId>
+				<version>2.22.2</version>
 			</plugin>
 		</plugins>
 	</build>
