@@ -34,6 +34,7 @@
 		<javax.servlet-apiVersion>3.0.1</javax.servlet-apiVersion>
 		<spring-security-oauth2Version>2.3.5.RELEASE</spring-security-oauth2Version>
 		<json-pathVersion>2.10.0</json-pathVersion>
+		<json-smartVersion>2.6.0</json-smartVersion>
 		<jjwtVersion>0.11.2</jjwtVersion>
 		<jose4jVersion>0.9.7</jose4jVersion>
 	</properties>
